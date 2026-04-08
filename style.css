@@ -1,0 +1,339 @@
+*{
+    margin: 0px;
+}
+.herro{
+    display: flex;
+    gap: 53px;
+}
+.WREMY{
+    display: flex; 
+    justify-content: space-around; 
+    margin-top: 20px; 
+    align-items: center;
+}
+.div1{
+    width: 510px;
+    height: 243px;
+    font-size: 56px;
+    color: #000000;
+    font-weight: 500;
+    margin-left: 110px;
+    margin-top: 100px;
+}
+.div2{
+    width: 505px;
+    height: 98px;
+    font-size: 36px;
+    margin-left: 110px;
+    margin-top: -80px;
+}
+.div3{
+    margin-left: 110px;
+    margin-top: 48px;
+    display: flex;
+    gap: 25px;
+}
+.bntZAKAZ{
+    margin-left: 110px;
+    margin-top: 25px;
+    width: 706px;
+    height: 41px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background-color: #3D68E1;
+    border-radius: 3px;
+    align-items: center;
+    border: none;
+}
+.CRM{
+    display: none;
+}
+.obsh{
+    display: flex; 
+    align-items: center; 
+    gap: 36px;
+}
+.inp1{
+    width: 332px; 
+    height: 41px;
+}
+.inp2{
+    width: 332px; 
+    height: 41px;
+}
+.ygala{
+    width: 960px;
+    height: 216px;
+    font-size: 40px;
+    /* margin-left: 242px; */
+    /* margin-top: 192px; */
+    padding-top: 64px;
+    margin: auto;
+}
+.OBEDENIE{
+    width: 850px;
+    height: 140px;
+    font-size: 48px;
+    margin: auto;
+    padding-top: 64px;
+    font-weight: 600;
+}
+.POD{
+    width: 850px;
+    height: 82px;
+    font-size: 30px;
+    margin: auto;
+    margin-top: 34px;
+}
+.imgTG{
+    margin-left: 545px;
+    margin-top: 44px;
+}
+.SOTRUTNIK{
+    width: 500px;
+    height: 140px;
+    font-size: 52px;
+    font-weight: 600;
+    margin: auto;
+    padding-top: 64px;
+}
+.SOTRUTNIK1{
+    width: 730px;
+    height: 82px;
+    font-size: 30px;
+    margin: auto;
+}
+.IMGCRM{
+    width: 701px;
+    height: 371px;
+    border-radius: 20px;
+    margin-left: 369px;
+    margin-top: 32px;
+}
+.SOTRUTNIK2{
+    width: 750px;
+    height: 140px;
+    font-size: 52px;
+    font-weight: 600;
+    margin: auto;
+    padding-top: 64px;
+}
+.OTZ{
+    font-size: 52px;
+    margin-left: 650px;
+    margin-top: 64px;
+}
+.BOLEYE{
+    width: 650px;
+    height: 82px;
+    font-size: 30px;
+    margin: auto;
+    margin-top: 32px;
+}
+.CARDOBSH{
+    display: flex;
+    gap: 32px;
+    margin-left: 196px;
+    margin-top: 32px;
+    flex-wrap: wrap;
+}
+.card1{
+    width: 328px;
+    height: 290px;
+    border-radius: 20px;
+    border: 1px solid #BDBDBD;
+}
+.CHASTIE{
+    width: 850px;
+    height: 70px;
+    margin-left: 610px;
+    font-size: 48px;
+    font-weight: 600;
+}
+.SKOLKO{
+    width: 800px;
+    height: 41px;
+    font-size: 30px;
+    font-weight: 500;
+    margin-left: 296px;
+    margin-top: 15px;
+}
+.SKOLKO2{
+    width: 800px;
+    height: 41px;
+    font-size: 30px;
+    font-weight: 500;
+    margin-left: 296px;
+    margin-top: 15px;
+}
+.SKOLKO1{
+    width: 600px;
+    height: 82px;
+    font-size: 30px;
+    font-weight: 500;
+    margin-left: 296px;
+    margin-top: 15px;
+}
+.OBSSKOLKO{
+    margin-left: 296px;
+}
+.hr{
+    width: 800px; 
+    margin-left: 296px;
+}
+.NASTROYKI{
+    font-size: 48px;
+    margin-left: 500px;
+    margin-top: 64px;
+}
+.inpOBSH{
+    width: 332px;
+    height: 41px;
+    display: flex;
+    gap: 24px;
+    margin-left: 376px;
+}
+.inp3{
+    width: 332px;
+    height: 41px;
+}
+@media(max-width: 510px){
+    .herro, .img{
+        display: none;
+    }
+    .LOGO{
+        margin-left: -100px;
+    }
+    /* .obsh{
+        margin-left: -80px;
+    } */
+     .div1{
+        width: 400px;
+        height: 135px;
+        margin-top: 72px;
+        /* font-size: 31px; */
+
+     }
+     .div2{
+        width: 225px;
+        height: 44px;
+        margin-top: 62px;
+        font-size: 18px;
+        
+     }
+     .div3{
+        width: 225px;
+        height: 44px;
+        display: inline;
+     }
+     .bntZAKAZ{
+        width: 328px;
+        height: 66px;
+        margin-left: 130px;
+     }
+     .obsh{
+        margin-left: -100px;
+     }
+     .inp1{
+        width: 328px;
+        height: 41px;
+        margin-top: 32px;
+        margin-left: 20px;
+     }
+     .inp2{
+        width: 328px;
+        height: 41px;
+        margin-left: 130px;
+        margin-top: 16px;
+     }
+     .ygala{
+        width: 360px;
+        height: 380px;
+        margin: auto;
+        margin-left: 25px;
+     }
+     .tttt{
+        margin-top: 100px
+     }
+     .OBEDENIE{
+        width: 328px;
+        height: 123px;
+        font-size: 32px;
+        
+     }
+     .POD{
+        width: 328px;
+        height: 66px;
+        font-size: 20px;
+     }
+     .imgTG{
+        margin-left: 15px;
+     }
+     .SOTRUTNIK{
+        width: 328px;
+        height: 82px;
+        font-size: 32px;
+        font-weight: 800;
+        margin-left: 30px;
+     }
+     .SOTRUTNIK1{
+        width: 328px;
+        height: 44px;
+        font-size: 20px;
+        margin-top: 32px;
+        margin-left: 30px;
+     }
+     .SOTRUTNIK2{
+        width: 328px;
+        height: 123px;
+        font-size: 40px;
+        margin-top: 32px;
+        margin-left: 40px;
+     }
+     .IMGCRM{
+        width: 328px;
+        height: 370px;
+        margin-left: 30px;
+         margin-top: 0pxpx;
+     }
+     .OTZ{
+        margin-left: 60px;
+
+     }
+     .BOLEYE{
+        width: 328px;
+        height: 44px;
+        font-size: 16px;
+     }
+     .CARDOBSH{
+        margin-left: 30px;
+
+     }
+     .OBSSKOLKO{
+        margin-left: 0px;
+    }
+    .SKOLKO{
+        margin-left: 0px;
+    }
+    .SKOLKO1{
+        margin-left: 0px;
+        width: 274px;
+        height: 81px;
+    }
+    .SKOLKO2{
+        width: 274px;
+        height: 54px;
+    }
+    .hr{
+        width: 328px; 
+        margin-left: 0px;
+    }
+    .CHASTIE{
+        margin-left: 30px;
+        width: 328px;
+        height: 41px;
+        font-size: 28px;
+        margin-top: 100px;
+    }
+}
